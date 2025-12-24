@@ -1,20 +1,20 @@
 [
   {
-    "prompt": "Write a short story about a friendly robot",
+    "prompt": "plan 3 day trip to mysore",
     "temperature": 0.2,
-    "openai_output": "In a small town nestled between rolling hills and vibrant fields, there lived a friendly robot named Benny. Benny was not like the robots you see in movies; he was small, round, and covered in bright blue paint that sparkled in the sunlight. His eyes were two glowing orbs that changed color depending on his mood—green when he was happy, yellow when he was curious, and red when",
-    "hf_gpt2_output": "named \"The Robot\" in the game.\n\nThe game is a cooperative game where you can play as a robot named \"The Robot\" and as a friend you can play as \"The Robot\" and as a robot named \"The Robot\" and as a friend you can play as \"The"
+    "open_ai": "Mysore, known for its rich history, stunning architecture, and vibrant culture, is a great destination for a 3-day trip. Here’s a suggested itinerary to help you make the most of your visit:\n\n### Day 1: Explore the City and Historical Sites\n\n**Morning:**\n- **Mysore Palace:** Start your day with a visit to the iconic Mysore Palace, one",
+    "hugging_face": "xia.\n\nI had a lot of fun. I was able to get to know my friends and family and get to know them better. I was able to get to know my family and get to know them better. I was able to get to know my friends and family and get to know"
   },
   {
-    "prompt": "Write a short story about a friendly robot",
+    "prompt": "plan 3 day trip to mysore",
     "temperature": 0.7,
-    "openai_output": "In a small town nestled between rolling hills and sparkling streams, there lived a friendly robot named Rolo. Rolo was not like the robots you’d read about in stories; he didn’t have a shiny metallic body or glowing eyes. Instead, he was crafted from colorful, recycled materials, giving him a patchwork appearance that matched the cheerful spirit of the town.\n\nEvery morning, as the sun peek",
-    "hf_gpt2_output": "and see how it transforms into a human.\n\nRead the novel by Alan Moore."
+    "open_ai": "Sure! Here's a suggested 3-day itinerary for a trip to Mysore, Karnataka, which is known for its rich cultural heritage, royal history, and beautiful palaces.\n\n### Day 1: Explore Mysore City\n\n**Morning:**\n- **Mysore Palace**: Start your day with a visit to the stunning Mysore Palace, one of the most famous tourist attractions in India.",
+    "hugging_face": ", where I met a group of friends and friends from my old band. It was the first time I'd actually seen them play together, and they were really passionate about it.\n\nI had already met a lot of people who had also played together, but they were all different. I just"
   },
   {
-    "prompt": "Write a short story about a friendly robot",
+    "prompt": "plan 3 day trip to mysore",
     "temperature": 1.0,
-    "openai_output": "In a small town nestled between rolling hills and sparkling streams, there was an unusual resident named Blip. Blip was a robot, though he didn’t resemble the metallic giants often seen in movies. Instead, he was a small, friendly figure made of smooth, rounded parts painted in cheerful colors. With big, expressive eyes and a soft, flashing smile, Blip brought joy to everyone he encountered",
-    "hf_gpt2_output": "or man from our favorite movie franchises or popular media.\n\nWrite a short story about the best game in the book of your favorite games by our favorite authors or favorite people. We'd love to meet these great writers.\n\nWrite a short story about a game show that is popular with children"
+    "open_ai": "A three-day trip to Mysore, known for its rich heritage, grand palaces, and vibrant culture, can be a delightful experience. Here’s a suggested itinerary to make the most of your time in this charming city:\n\n### Day 1: Exploring Historical Sites\n\n#### Morning\n- **Visit Mysore Palace**: Start your day early by visiting the iconic Mysore Palace. Take a guided",
+    "hugging_face": "lmuseum in Thessaloniki, Greece. I was also excited to find this beautiful piece of art in a museum about 30 minutes late!\n\nIf you live in the Eastern Mediterranean Region, it is probably not really a problem to visit the museum, in Athens or Toulouse."
   }
 ]
